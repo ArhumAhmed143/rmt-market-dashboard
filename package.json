@@ -1,0 +1,30 @@
+{
+  "name": "rmt-market-intelligence-dashboard",
+  "version": "2.0.0",
+  "description": "Full-Stack Medical Device Market Intelligence Dashboard for Revive Medical Technologies (RMT)",
+  "private": true,
+  "scripts": {
+    "backend:dev": "npm --prefix backend run dev",
+    "backend:start": "npm --prefix backend start",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build",
+    "server:dev": "npm --prefix backend run dev",
+    "server:start": "npm --prefix backend start",
+    "client:dev": "npm --prefix frontend run dev",
+    "client:build": "npm --prefix frontend run build",
+    "seed": "npm --prefix backend run seed",
+    "install:all": "npm --prefix backend install && npm --prefix frontend install"
+  },
+
+  "keywords": [
+    "revive-medical-technologies",
+    "medical-devices",
+    "pakistan-market",
+    "drap-regulatory",
+    "react",
+    "express",
+    "mongodb"
+  ],
+  "author": "Revive Medical Technologies (RMT)",
+  "license": "ISC"
+}

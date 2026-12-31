@@ -1,0 +1,105 @@
+{
+  "market_overview": {
+    "total_market_size_usd": 700000000,
+    "growth_rate": "8-15%",
+    "import_dependency": ">90%",
+    "recorded_imports_cif_usd": 328000000,
+    "total_importers": 1451,
+    "supplier_countries": 68,
+    "local_manufacturers": 94,
+    "top_supplier": "China",
+    "top_supplier_share": "40.7%",
+    "top_5_suppliers_combined": "~75%"
+  },
+  "import_categories": [
+    {
+      "name": "Surgical & General Disposables",
+      "share": 41.1
+    },
+    {
+      "name": "Imaging & Medical Equipment",
+      "share": 25.1
+    },
+    {
+      "name": "IVD & Laboratory",
+      "share": 16.8
+    },
+    {
+      "name": "Hospital Furniture & Mobility",
+      "share": 6.5
+    },
+    {
+      "name": "Cardiovascular",
+      "share": 5.8
+    },
+    {
+      "name": "Renal & Dialysis",
+      "share": 4.7
+    }
+  ],
+  "top_suppliers": [
+    {
+      "rank": 1,
+      "country": "China",
+      "share": 40.7
+    },
+    {
+      "rank": 2,
+      "country": "Japan",
+      "share": null
+    },
+    {
+      "rank": 3,
+      "country": "Malaysia",
+      "share": null
+    },
+    {
+      "rank": 4,
+      "country": "Germany",
+      "share": null
+    },
+    {
+      "rank": 5,
+      "country": "USA",
+      "share": null
+    }
+  ],
+  "drap_regulatory": {
+    "classification": [
+      "Class A",
+      "Class B",
+      "Class C",
+      "Class D"
+    ],
+    "reference_countries": [
+      "USA",
+      "Japan",
+      "Australia",
+      "Canada",
+      "Austria",
+      "Belgium",
+      "Denmark",
+      "France",
+      "Germany",
+      "Ireland",
+      "Italy",
+      "Netherlands",
+      "Norway",
+      "Spain",
+      "Sweden",
+      "Switzerland",
+      "UK"
+    ],
+    "registration_fees_usd": {
+      "Class A": 25,
+      "Class B": 125,
+      "Class C": 250,
+      "Class D": 250
+    },
+    "validity_years": 5,
+    "authorized_representative_required": true,
+    "e_portal_launched": "2025-07-21",
+    "import_noc_system": "Pakistan Single Window (PSW)",
+    "import_noc_effective": "2026-03-04"
+  }
+}

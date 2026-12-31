@@ -1,0 +1,504 @@
+{
+  "nav": {
+    "brand": "Revive Medical",
+    "subBrand": "Market Intelligence",
+    "dashboard": "Dashboard",
+    "imports": "Import Categories",
+    "suppliers": "Top Suppliers",
+    "regulatory": "DRAP Regulatory",
+    "inquiry": "Consultation",
+    "admin": "Admin Portal",
+    "company": "Company",
+    "about": "About RMT",
+    "products": "Device Portfolio",
+    "capabilities": "Capabilities",
+    "certifications": "Certifications",
+    "clients": "Clients & Partners",
+    "team": "Leadership & Team",
+    "caseStudies": "Case Studies"
+  },
+  "footer": {
+    "tagline": "Empowering global medical device innovators with deep regulatory, manufacturing, and market intelligence in Pakistan.",
+    "credentials": "Dual-Headquartered: Houston, TX (USA) & Lahore, Punjab (Pakistan) | ISO 13485:2016 Certified Partner",
+    "rights": "All rights reserved. Data verified against Ministry of Commerce & DRAP MDR 2017.",
+    "quickLinks": "Quick Links",
+    "legal": "Legal & Regulatory Notice",
+    "disclaimer": "Market estimations and statutory figures are compiled for strategic advisory purposes. Device marketing authorizations remain subject to DRAP Medical Device Rules, 2017.",
+    "contact": "Houston: +1 (713) 555-0199 | Lahore: +92 (42) 3575-0199 | advisory@revivemedtech.com"
+  },
+  "dashboard": {
+    "title": "Pakistan Medical Device Market Intelligence",
+    "subtitle": "Authoritative FY2024-25 market analytics, import distributions, and DRAP regulatory pathways for global medical technology innovators.",
+    "lastUpdated": "Live Data Base • FY2024-25 Customs & DRAP Baseline",
+    "kpi": {
+      "totalMarket": "Total End-Market Valuation",
+      "growthRate": "Annual Compound Growth (CAGR)",
+      "importDep": "Import Dependency",
+      "cifImports": "Sea-Port CIF Recorded Imports",
+      "importers": "Active Commercial Importers",
+      "suppliers": "Supplying Nations",
+      "localMfg": "Licensed Domestic Manufacturers",
+      "topSupplier": "Leading Supplier Nation",
+      "top5Combined": "Top 5 Countries Combined Share"
+    },
+    "kpiDesc": {
+      "totalMarket": "Total domestic market size spanning sea, air freight, and distributor margins",
+      "growthRate": "Fueled by healthcare modernization and expanding hospital networks",
+      "importDep": "Over 90% of all medical equipment and consumables are sourced abroad",
+      "cifImports": "Maritime consignments processed at Karachi Port and Port Qasim",
+      "importers": "Active PRAL customs NTN registered medical device importers",
+      "suppliers": "Global sovereign trade footprint supplying Pakistani healthcare",
+      "localMfg": "Limited domestic units primarily producing low-risk consumables",
+      "topSupplier": "Dominates sea-port medical consumables and equipment volume",
+      "top5Combined": "China, Japan, Malaysia, Germany, and the United States"
+    },
+    "strategicOpportunity": {
+      "title": "Strategic Commercial Imperative for International OEMs",
+      "point1Title": "Massive Untapped Deficit",
+      "point1Text": "With >90% import reliance on a $700M market, international suppliers face immediate, recurring clinical demand without direct domestic substitution.",
+      "point2Title": "DRAP Rule 67 Fast-Track",
+      "point2Text": "Holders of US FDA 510(k)/PMA or EU CE Mark bypass mandatory DRAP foreign manufacturing site inspections under Rule 15(2) & 15(3).",
+      "point3Title": "Authorized Representative Requirement",
+      "point3Text": "Foreign manufacturers must appoint an in-country Authorized Representative holding a DRAP Establishment License (Form-6/7). RMT provides turnkey representation.",
+      "cta": "Request Market Entry Consultation"
+    },
+    "categoryPreviewTitle": "Import Distribution by Medical Vertical",
+    "supplierPreviewTitle": "Top Source Economies",
+    "viewAll": "Explore Detailed Analytics"
+  },
+  "imports": {
+    "title": "Medical Device Import Categories Breakdown",
+    "subtitle": "Analysis of recorded CIF shipments across 6 core healthcare verticals totaling 100% of sea customs clearances.",
+    "chartTitle": "Market Share Distribution by Clinical Discipline",
+    "tableTitle": "Category Share & Estimated CIF Volume Allocation ($328M Baseline)",
+    "category": "Medical Device Category",
+    "share": "Import Share (%)",
+    "estimatedValue": "Estimated Sea-Port CIF Value",
+    "clinicalScope": "Clinical Scope & Strategic Outlook",
+    "drilldown": {
+      "selectPrompt": "Click on any chart segment or table row to inspect category dynamics and market positioning.",
+      "surgicalDesc": "Highest volume vertical consisting of catheters, syringes, surgical gloves, gauze, cannulas, and single-use intervention kits. High turnover and bulk institutional tender procurement.",
+      "imagingDesc": "Capital intensive high-technology machinery including MRI, CT scanners, Doppler ultrasound, and digital X-ray suites. Strong demand driven by tier-1 private hospital expansions.",
+      "ivdDesc": "Clinical biochemistry analyzers, hematology reagents, molecular PCR kits, and rapid diagnostic point-of-care tests with steady recurring reagent revenue.",
+      "furnitureDesc": "ICU motorized beds, patient stretchers, surgical lighting, OT tables, and mobility assistive rehabilitation devices.",
+      "cardioDesc": "High-value interventional cardiology devices including drug-eluting stents, balloon catheters, pacemakers, and vascular prostheses.",
+      "renalDesc": "Hemodialysis machines, high-flux dialyzers, bloodlines, and peritoneal dialysis consumables addressing widespread chronic kidney disease (CKD) prevalence."
+    }
+  },
+  "suppliers": {
+    "title": "Global Supplier Economies & Trade Concentration",
+    "subtitle": "Evaluating Pakistan's supply footprint across 68 nations and high concentration within the top 5 source countries.",
+    "chartTitle": "Leading Supplier Nations & Market Share",
+    "dominantSupplierTitle": "China's Market Leadership (40.7%)",
+    "dominantSupplierText": "China holds a commanding 40.7% share of Pakistan's recorded sea imports, particularly dominant in surgical disposables, hospital furniture, and intermediate diagnostic machinery.",
+    "top5CombinedTitle": "Top 5 Concentration (~75%)",
+    "top5CombinedText": "The top 5 nations (China, Japan, Malaysia, Germany, USA) account for approximately three-quarters of total medical supplies, reflecting an established preference for both cost-efficient disposables (China, Malaysia) and premium precision electronics (USA, Germany, Japan).",
+    "filterPrompt": "Filter or highlight nations:",
+    "allCountries": "All 5 Top Nations",
+    "countryRank": "Rank",
+    "country": "Country",
+    "share": "Recorded Share",
+    "primaryStrengths": "Strategic Segment Strengths",
+    "status": "Verification Status",
+    "chinaStrengths": "General disposables, electro-medical instruments, patient monitoring",
+    "japanStrengths": "Endoscopy (Olympus, Pentax), high-end diagnostic ultrasound, MRI",
+    "malaysiaStrengths": "Latex & nitrile examination gloves, medical tubing, wound care",
+    "germanyStrengths": "Precision surgical instruments, anesthesia workstations, high-end imaging (Siemens)",
+    "usaStrengths": "Advanced cardiovascular stents, orthopedic implants, specialized oncology IVD"
+  },
+  "regulatory": {
+    "title": "DRAP Regulatory Framework & Pathways",
+    "subtitle": "Drug Regulatory Authority of Pakistan (DRAP) Medical Devices Rules 2017: Risk tiers, Rule 67 reference pathways, fee structures, and the digital Pakistan Single Window.",
+    "overviewTitle": "Risk Classification System",
+    "overviewSubtitle": "Pakistan categorizes medical devices into 4 tiers aligned with IMDRF/GHTF harmonized international standards.",
+    "classA": "Class A — Low Risk",
+    "classADesc": "Non-invasive consumables, surgical dressings, simple manual instruments, tongue depressors.",
+    "classB": "Class B — Low-to-Moderate Risk",
+    "classBDesc": "Surgical gloves, hypodermic needles, suction equipment, standard diagnostic IVD reagents.",
+    "classC": "Class C — Moderate-to-High Risk",
+    "classCDesc": "Electrosurgical generators, ventilators, infusion pumps, orthopedic bone fixation pins.",
+    "classD": "Class D — Highest Risk",
+    "classDDesc": "Coronary stents, implantable pacemakers, heart valves, implantable neurological devices.",
+    "feeScheduleTitle": "DRAP Registration Fee Calculator (5-Year Term)",
+    "calculatorDesc": "Official statutory registration fee per device family. Conversion baseline: PKR 280-290/USD.",
+    "rule67Title": "Rule 67 Reference Regulatory Jurisdictions",
+    "rule67Subtitle": "17 Stringently Regulated Jurisdictions Qualifying for Fast-Track Review and Inspection Waivers.",
+    "searchPlaceholder": "Search reference country (e.g. USA, Germany, Japan)...",
+    "benefitTitle": "Rule 15(2) & 15(3) Inspection Waiver",
+    "benefitText": "Medical devices having marketing authorization from any of these 17 jurisdictions are legally exempt from physical pre-registration on-site inspection of foreign manufacturing premises by DRAP inspectors.",
+    "digitalTitle": "DRAP Digital Modernization Milestones",
+    "ePortal": "DRAP e-Services Portal Launch",
+    "ePortalDate": "July 21, 2025",
+    "ePortalDesc": "Digitized establishment licensing (Form-6/7), device dossier electronic submission, and paperless post-market tracking.",
+    "psw": "Pakistan Single Window (PSW) Mandatory NOC",
+    "pswDate": "March 4, 2026",
+    "pswDesc": "Full customs clearance integration. All maritime and air consignments require automated DRAP electronic NOC validation prior to cargo release."
+  },
+  "inquiry": {
+    "title": "Corporate Regulatory & Market Entry Consultation",
+    "subtitle": "Direct intake for international medical device OEMs seeking Authorized Representation, DRAP registrations, and contract manufacturing in Pakistan.",
+    "formTitle": "Consultation & Representation Intake",
+    "fullName": "Full Name",
+    "email": "Corporate Email",
+    "company": "Company / Manufacturer Name",
+    "country": "Origin Country",
+    "interestArea": "Primary Strategic Interest",
+    "requirement": "Device Portfolio & Project Scope",
+    "requirementPlaceholder": "Specify your device types, risk classification (FDA/CE status), target entry timeline, or regulatory advisory needs...",
+    "interestOptions": {
+      "regulatory_advisory": "DRAP Regulatory Dossier & Market Authorization",
+      "authorized_rep": "Local Authorized Representative (Form-6/7)",
+      "contract_mfg": "Contract Manufacturing & ISO 13485 Tech Transfer",
+      "market_entry": "Comprehensive Commercial Distribution & Market Entry",
+      "general": "General Market Intelligence Query"
+    },
+    "submit": "Submit Consultation Request",
+    "submitting": "Submitting Request...",
+    "successMsg": "Thank you. Your inquiry has been registered. An RMT senior regulatory consultant will contact you within 24 hours.",
+    "trustBadges": {
+      "badge1": "ISO 13485:2016 Compliant Advisory",
+      "badge2": "Full Legal Authorized Representation",
+      "badge3": "Fast-Track DRAP Rule 67 Pathways",
+      "badge4": "Strict Mutual NDA Confidentiality"
+    }
+  },
+  "admin": {
+    "title": "Client Inquiries Management Portal",
+    "subtitle": "Internal RMT lead inspection and commercial consultation records.",
+    "passcodePrompt": "Enter Admin Passcode to View Protected Leads",
+    "passcodePlaceholder": "Enter passcode (Default: rmtadmin2026)",
+    "unlock": "Access Portal",
+    "exportCsv": "Export CSV",
+    "exportJson": "Export JSON",
+    "totalLeads": "Total Inquiries Captured",
+    "table": {
+      "date": "Date & Time",
+      "name": "Contact Name",
+      "email": "Email",
+      "company": "Company",
+      "country": "Country",
+      "interest": "Service Area",
+      "requirement": "Requirement Details",
+      "status": "Status"
+    },
+    "noLeads": "No client inquiries recorded yet.",
+    "invalidPasscode": "Incorrect passcode. Please try again."
+  },
+  "common": {
+    "loading": "Loading market intelligence data...",
+    "error": "Unable to fetch data from API. Please verify server connectivity.",
+    "retry": "Retry Connection",
+    "usd": "USD",
+    "years": "Years",
+    "viewDetails": "View Details",
+    "close": "Close"
+  },
+  "about": {
+    "badge": "Company Profile & Overview",
+    "title": "Engineering the Future of Medical Devices",
+    "subtitle": "Revive Medical Technologies (RMT) bridges advanced global regulatory jurisdictions with emerging healthcare markets through turnkey medical device engineering, contract manufacturing, and regulatory compliance.",
+    "companyName": "Revive Medical Technologies",
+    "tagline": "Engineering the Future of Medical Devices",
+    "foundedLabel": "Founded",
+    "foundedVal": "2019",
+    "hqLabel": "Dual Corporate Headquarters",
+    "hqVal": "Houston, Texas (USA) + Lahore, Punjab (Pakistan)",
+    "missionTitle": "Our Mission",
+    "missionDesc": "To deliver FDA/CE-grade medical device engineering, regulatory, and manufacturing services to global OEMs entering emerging markets.",
+    "visionTitle": "Our Vision",
+    "visionDesc": "To be the bridge between advanced regulatory jurisdictions and emerging healthcare markets.",
+    "leadershipTitle": "Executive Leadership",
+    "leadershipSubtitle": "Proven biomedical innovation, international patents, and academic excellence guiding global medical technology execution.",
+    "ceoName": "Dr. Murtaza Najabat Ali",
+    "ceoRole": "Chief Executive Officer (CEO)",
+    "ceoBio": "27 patents, 50+ research publications, PhD in Biomedical Engineering",
+    "achievements": {
+      "patents": "27 International Patents",
+      "publications": "50+ Scientific Publications",
+      "standards": "ISO 13485:2016 Certified",
+      "deployments": "120+ Technologies Delivered"
+    },
+    "presence": {
+      "usa": "Houston, Texas, USA",
+      "usaDesc": "Strategic corporate leadership, international OEM liaison, and US FDA regulatory interface in the Houston Medical Center corridor.",
+      "pk": "Lahore, Punjab, Pakistan",
+      "pkDesc": "High-precision engineering center, cleanroom assembly facilities, and DRAP Form-6/Form-7 regulatory operations."
+    },
+    "exploreProducts": "Explore Device Portfolio",
+    "exploreCapabilities": "View Engineering Capabilities"
+  },
+  "products": {
+    "badge": "Proprietary Medical Devices",
+    "title": "RMT Medical Device Portfolio",
+    "subtitle": "Indigenous medical device platforms and contract-engineered technologies developed and manufactured under ISO 13485:2016 quality management.",
+    "ctaInquire": "Inquire Regarding Specifications",
+    "status": {
+      "drapApproved": "DRAP Approved",
+      "commercial": "Commercial Production",
+      "fdaPending": "US FDA Submission",
+      "rAndD": "Advanced Development",
+      "contractMfg": "Contract OEM / ODM"
+    },
+    "items": {
+      "ventilator": {
+        "title": "Emergency Ventilators",
+        "category": "Critical Care & Respiration",
+        "description": "COVID-19 response, indigenous design, DRAP approved critical care mechanical ventilator system.",
+        "badge": "DRAP Approved"
+      },
+      "papr": {
+        "title": "PAPR (Powered Air Purifying Respirators)",
+        "category": "Infection Control & PPE",
+        "description": "Healthcare worker protection positive-pressure air filtration system for viral containment.",
+        "badge": "Mass Production"
+      },
+      "microspheres": {
+        "title": "Intravascular Microspheres",
+        "category": "Interventional Oncology & Embolization",
+        "description": "Embolization therapies for hypervascular tumors and arteriovenous malformations; US FDA submission platform.",
+        "badge": "US FDA Submission"
+      },
+      "stents": {
+        "title": "Coronary Stents",
+        "category": "Interventional Cardiology",
+        "description": "Drug-eluting stent platforms engineered for vessel scaffolding and controlled anti-proliferative drug delivery.",
+        "badge": "Class C / D Device"
+      },
+      "catheters": {
+        "title": "Diagnostic Catheters",
+        "category": "Cardiovascular Diagnostics",
+        "description": "Multi-lumen diagnostic catheters engineered for intravascular pressure monitoring and radiopaque navigation.",
+        "badge": "Precision Extrusion"
+      },
+      "custom": {
+        "title": "Custom Medical Devices",
+        "category": "Contract Engineering & ODM",
+        "description": "Turnkey contract design & development services from bench prototype to pilot cleanroom production.",
+        "badge": "OEM / Turnkey"
+      }
+    },
+    "banner": {
+      "title": "Need Custom Device Development or Turnkey Manufacturing?",
+      "description": "Our ISO 13485:2016 engineering facility in Lahore and corporate office in Houston offer turnkey contract development for global OEMs.",
+      "cta": "Contact Regulatory & Engineering Team"
+    }
+  },
+  "capabilities": {
+    "badge": "Turnkey Engineering & Advisory",
+    "title": "Comprehensive Engineering & Regulatory Services",
+    "subtitle": "End-to-end medical device solutions from initial concept and prototyping through international regulatory clearances and cleanroom production.",
+    "ctaInquire": "Request Service Scope",
+    "services": {
+      "rnd": {
+        "title": "Product Development & R&D",
+        "description": "Concept to prototype to production engineering with advanced CAD/CAM modeling, rapid prototyping, and biomedical device architecture.",
+        "deliverables": "Concept Design • Prototyping • Pilot Production"
+      },
+      "regulatory": {
+        "title": "Regulatory Affairs",
+        "description": "Turnkey regulatory submissions and registrations across US FDA 510(k), EU MDR CE Mark, DRAP, and Saudi FDA jurisdictions.",
+        "deliverables": "US FDA 510(k) • EU MDR CE Mark • DRAP • Saudi FDA"
+      },
+      "mfg": {
+        "title": "Contract Manufacturing",
+        "description": "Certified medical device manufacturing operating under ISO 13485:2016 QMS with controlled cleanroom assembly and packaging.",
+        "deliverables": "ISO 13485:2016 QMS • Cleanroom Assembly • Sterile Packaging"
+      },
+      "testing": {
+        "title": "Testing & Validation",
+        "description": "Comprehensive design verification and validation including bench testing, biocompatibility evaluation, and sterilization validation.",
+        "deliverables": "Bench Testing • Biocompatibility • Sterilization Validation"
+      }
+    },
+    "banner": {
+      "title": "Looking for a Qualified Medical Technology Partner?",
+      "description": "RMT combines US commercial access with ISO 13485 manufacturing capabilities to accelerate your product launch.",
+      "cta": "Schedule Consultation"
+    }
+  },
+  "certifications": {
+    "badge": "Quality & Regulatory Compliance",
+    "title": "RMT Credentials & Regulatory Accreditations",
+    "subtitle": "International quality management certifications, global regulatory clearances, and statutory establishment licenses supporting medical technology commercialization.",
+    "items": {
+      "iso": {
+        "title": "ISO 13485:2016",
+        "category": "Quality Management System (QMS)",
+        "description": "Comprehensive medical devices quality management system certification covering design, development, cleanroom assembly, and contract manufacturing.",
+        "badge": "Certified QMS"
+      },
+      "fda": {
+        "title": "US FDA 510(k)",
+        "category": "United States Clearance",
+        "description": "Multiple premarket clearances under Section 510(k) of the Food, Drug, and Cosmetic Act demonstrating substantial equivalence.",
+        "badge": "Multiple Clearances"
+      },
+      "ce": {
+        "title": "EU MDR CE Mark",
+        "category": "European Union Conformity",
+        "description": "European Medical Device Regulation (EU 2017/745) CE Marking conformity assessments for Class IIa and Class IIb active and implantable devices.",
+        "badge": "Class IIa / IIb"
+      },
+      "drap": {
+        "title": "DRAP Establishment License",
+        "category": "Pakistan Statutory Licensing",
+        "description": "Drug Regulatory Authority of Pakistan statutory Form-6 (Manufacturing) and Form-7 (Commercial Import & Authorized Representation) establishment licenses.",
+        "badge": "Form-6 / Form-7"
+      },
+      "technologies": {
+        "title": "120+ Technologies Delivered",
+        "category": "Track Record & Commercial Delivery",
+        "description": "Over 120 medical technologies, devices, and regulatory dossiers engineered, verified, validated, and successfully transferred worldwide.",
+        "badge": "Proven Delivery"
+      }
+    },
+    "banner": {
+      "title": "Require Turnkey Regulatory Clearances or OEM Licensing?",
+      "description": "Leverage RMT's accredited quality systems and multi-jurisdiction regulatory filings to bring your medical devices to market faster.",
+      "cta": "Request Regulatory Consultation"
+    }
+  },
+  "clients": {
+    "badge": "Global Ecosystem & Collaborations",
+    "title": "Clients & Strategic Partnerships",
+    "subtitle": "Trusted by global medical device OEMs, leading universities, precision engineering groups, and international joint ventures.",
+    "categories": {
+      "international": {
+        "title": "International OEM Clients",
+        "badge": "Confidential Commercial OEMs",
+        "description": "Multinational medical device manufacturers and brand holders engaging RMT for turnkey design, contract assembly, and regulatory representation (anonymized under mutual non-disclosure agreements).",
+        "items": [
+          "Global Cardiovascular OEM (USA)",
+          "In Vitro Diagnostics Manufacturer (EU)",
+          "Critical Care Technologies Group (Middle East)"
+        ]
+      },
+      "academic": {
+        "title": "Academic & Research Institutions",
+        "badge": "Clinical & Scientific R&D",
+        "description": "Collaborative research and clinical technology development partnerships with Pakistan's premier biomedical institutions.",
+        "items": [
+          "Riphah International University",
+          "National University of Sciences and Technology (NUST)"
+        ]
+      },
+      "industrial": {
+        "title": "Industrial & Precision Manufacturing",
+        "badge": "Precision Engineering",
+        "description": "Strategic manufacturing alliances integrating precision tooling, polymer processing, and cleanroom packaging.",
+        "items": [
+          "Alsons Group",
+          "Mediplas"
+        ]
+      },
+      "jv": {
+        "title": "International Joint Ventures",
+        "badge": "Global Strategic Alliance",
+        "description": "Direct bilateral manufacturing, technology transfer, and commercialization joint ventures bridging international manufacturing with local distribution.",
+        "items": [
+          "Guangdong Baihe Medical Technology (China)"
+        ]
+      }
+    },
+    "banner": {
+      "title": "Partner with Revive Medical Technologies",
+      "description": "Whether you are a global OEM seeking market access or an institution pursuing collaborative R&D, RMT offers proven engineering infrastructure.",
+      "cta": "Initiate Partnership Discussion"
+    }
+  },
+  "team": {
+    "badge": "Leadership & Experts",
+    "title": "Executive Leadership & Technical Directors",
+    "subtitle": "Biomedical engineers, regulatory strategists, and quality management specialists steering RMT's global device innovations.",
+    "members": {
+      "ceo": {
+        "name": "Dr. Murtaza Najabat Ali",
+        "role": "Chief Executive Officer (CEO)",
+        "badge": "Executive Leadership",
+        "description": "27 patents, 50+ research publications, PhD in Biomedical Engineering. Oversees global strategy, OEM technology partnerships, and biomedical innovation.",
+        "credentials": "27 Patents • 50+ Publications • PhD Biomedical Eng."
+      },
+      "regulatory": {
+        "name": "Head of Regulatory Affairs",
+        "role": "Director of Statutory & Global Compliance",
+        "badge": "Regulatory Affairs",
+        "description": "Leads US FDA 510(k), EU MDR CE Mark, DRAP Rule 67, and Saudi FDA statutory submissions and Authorized Representative operations.",
+        "credentials": "FDA 510(k) • EU MDR CE Mark • DRAP Form-6/7"
+      },
+      "engineering": {
+        "name": "Head of Engineering / R&D",
+        "role": "Director of Biomedical Engineering & Prototyping",
+        "badge": "Engineering & R&D",
+        "description": "Directs CAD/CAM modeling, precision extrusion, rapid tooling, and device prototyping from concept design to pilot production.",
+        "deliverables": "CAD/CAM • Prototyping • Device Architecture"
+      },
+      "qa": {
+        "name": "Head of Quality Assurance (ISO 13485)",
+        "role": "Director of Quality Systems & Cleanrooms",
+        "badge": "Quality Assurance",
+        "description": "Oversees ISO 13485:2016 quality management system compliance, cleanroom air quality validation, sterilization audits, and risk management.",
+        "credentials": "ISO 13485:2016 QMS • Cleanroom QA • Risk Management"
+      }
+    },
+    "banner": {
+      "title": "Collaborate with RMT's Technical Leadership",
+      "description": "Our multidisciplinary biomedical engineering team is ready to evaluate your device design and regulatory roadmap.",
+      "cta": "Schedule Technical Consultation"
+    }
+  },
+  "caseStudies": {
+    "badge": "Proven Execution & Track Record",
+    "title": "Flagship Medical Device Case Studies",
+    "subtitle": "Real-world engineering, rapid prototyping, international regulatory approvals, and scaled cleanroom manufacturing delivered by RMT.",
+    "stories": {
+      "ventilator": {
+        "title": "COVID-19 Emergency Ventilator",
+        "category": "Critical Care Mechanical Ventilation",
+        "badge": "90-Day Rapid Deployment",
+        "summary": "90 days concept to deployment, DRAP fast-track regulatory approval during national critical care shortages.",
+        "metrics": {
+          "speed": "90 Days to Deployment",
+          "approval": "DRAP Fast-Track",
+          "impact": "Emergency Clinical Response"
+        },
+        "description": "In response to urgent pandemic healthcare demands, RMT engineered, bench-tested, and manufactured an indigenous ICU mechanical ventilator platform from initial concept to clinical deployment in 90 days with fast-track DRAP regulatory authorization."
+      },
+      "microspheres": {
+        "title": "US Microsphere Partnership",
+        "category": "Interventional Oncology & Drug Delivery",
+        "badge": "US FDA Regulatory Submission",
+        "summary": "R&D complete, US FDA submission in progress for polymer microspheres targeting arterial embolization.",
+        "metrics": {
+          "status": "R&D Complete",
+          "filing": "US FDA In Progress",
+          "focus": "Embolization Therapies"
+        },
+        "description": "Collaborative interventional device initiative resulting in completed polymer synthesis, microsphere size calibration, and biocompatibility testing, advancing into active US FDA 510(k) submission."
+      },
+      "papr": {
+        "title": "PAPR Mass Production",
+        "category": "PPE & Healthcare Worker Containment",
+        "badge": "5,000+ Units Scaled",
+        "summary": "5000+ units delivered during pandemic to frontline healthcare institutions with positive-pressure HEPA filtration.",
+        "metrics": {
+          "volume": "5,000+ Units Delivered",
+          "protection": "Healthcare Frontline",
+          "filtration": "Positive-Pressure HEPA"
+        },
+        "description": "Engineered and mass-manufactured Powered Air Purifying Respirators (PAPR) under ISO 13485 quality systems, delivering over 5,000 certified units to tertiary hospitals during peak infectious outbreaks."
+      }
+    },
+    "banner": {
+      "title": "Bring Your Medical Technology Concept to Life",
+      "description": "Partner with RMT for rapid engineering development, strict regulatory adherence, and scaled manufacturing.",
+      "cta": "Discuss Your Next Project"
+    }
+  }
+}
+
+
+
+
+
+
+
